@@ -66,3 +66,4 @@ jobs:
           path: out/dfroot-${{ matrix.kmi }}.ko
           retention-days: 7
           if-no-files-found: error
+
